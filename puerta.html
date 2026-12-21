@@ -1,0 +1,53 @@
+<a-entity id="bisagra"
+
+     animation__abrir="
+        property: rotation;
+        to: 0 -90 0;
+        dur: 1000;
+        startEvents: abrir"
+
+    animation__cerrar="
+        property: rotation;
+        to: 0 0 0;
+        dur: 1000;
+        startEvents: cerrar">
+    <a-box
+        id="puerta"
+        class="interactivo"
+        width="0.30"
+        height="0.40"
+        depth="0.005"
+        position="0.15 0 0"
+        src="#madera">
+    </a-box>
+
+<a-entity id="manilla" position="0.26 0 0">
+
+    <!-- Barra vertical -->
+    <a-cylinder
+        radius="0.005"
+        height="0.08"
+        position="0 0 0.025"
+        color="silver">
+    </a-cylinder>
+
+    <!-- Soporte superior -->
+    <a-cylinder
+        radius="0.004"
+        height="0.025"
+        position="0 0.035 0.014"
+        rotation="90 0 0"
+        color="silver">
+    </a-cylinder>
+
+    <!-- Soporte inferior -->
+    <a-cylinder
+        radius="0.004"
+        height="0.025"
+        position="0 -0.035 0.014"
+        rotation="90 0 0"
+        color="silver">
+    </a-cylinder>
+
+</a-entity>
+

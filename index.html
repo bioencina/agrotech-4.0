@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <title>AGROTECH 4.0</title>
+
+    <!-- Biblioteca A-Frame -->
+    <script src="aframe.min.js"></script>
+    <style>
+
+    #controles {
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        width: 220px;
+        padding: 20px;
+        background: rgba(20, 35, 45, 0.9);
+        color: white;
+        border-radius: 12px;
+        font-family: Arial, sans-serif;
+        z-index: 1000;
+    }
+
+    #controles label {
+        display: block;
+        margin-top: 15px;
+    }
+
+    #controles input {
+        width: 100%;
+    }
+
+    #controles button {
+        width: 100%;
+        margin-top: 20px;
+        padding: 10px;
+        cursor: pointer;
+    }
+
+</style>
+
+</head>
+
+<body>
+
+    <a-scene>
+        <a-assets>
+            <img id="madera" src="madera.jpg">
+        </a-assets>
+
+        <!-- ESCENARIO -->
+
+        <!-- Fondo -->
+       <a-sky color="#15242C"></a-sky>
+
+        <!-- Suelo -->
+        <a-plane
+            id="suelo"
+            width="10"
+            height="10"
+            position="0 0 0"
+            rotation="-90 0 0"
+            color="#233E47">
+        </a-plane>
+
+
+        <!-- COMPONENTES EXTERNOS -->
+
+        <!-- Mesa de laboratorio -->
+        <a-entity
+            id="mobiliario"
+            position="0 0 -3">
+        </a-entity>
+        <!--Caja -->
+       <a-entity
+             id="sistema"
+             position="0 0.8 -3"
+             rotation="0 -5 0">
+        </a-entity>
+        <!-- Interacción con el ratón -->
+        <a-entity
+            cursor="rayOrigin: mouse"
+            raycaster="objects: .interactivo">
+        </a-entity>
+        <a-camera
+            id="camara"
+            position="0 1.15 -1.5"
+            rotation="0 0 0">
+        </a-camera>
+        <!-- Menú de dispositivos -->
+        <a-entity
+            id="menu"
+            position="-1.25 1.40 -3">
+        </a-entity>
+
+
+    </a-scene>
+
+    <!-- Carga de componentes externos -->
+    <script src="escenario.js"></script>
+    <script src="puerta.js"></script>
+    <script src="cargar.js"></script>
+    <script src="visor.js"></script>
+
+    <div id="controles">
+
+    <h3>Visor AGROTECH</h3>
+
+    <label>Giro horizontal</label>
+    <input type="range"
+           id="giro"
+           min="-180"
+           max="180"
+           value="0"
+           oninput="actualizarVista()">
+
+    
+    <label>Ampliación</label>
+    <input type="range"
+           id="zoom"
+           min="0.5"
+           max="2"
+           step="0.1"
+           value="1"
+           oninput="actualizarVista()">
+
+    <button onclick="restablecerVista()">
+        Restablecer vista
+    </button>
+
+</div>
+   
+
+</body>
+
+</html>
+

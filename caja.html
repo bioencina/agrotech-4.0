@@ -1,0 +1,94 @@
+<a-entity id="caja">
+
+    <!-- Base -->
+    <a-box
+        id="base"
+        width="0.30"
+        height="0.005"
+        depth="0.30"
+        position="0 0.0025 0"
+        src="#madera">
+    </a-box>
+
+    <!-- Pared izquierda -->
+    <a-box
+        id="paredIzquierda"
+        width="0.005"
+        height="0.390"
+        depth="0.30"
+        position="-0.1475 0.20 0"
+        src="#madera">
+    </a-box>
+
+    <!-- Pared derecha -->
+    <a-box
+        id="paredDerecha"
+        width="0.005"
+        height="0.390"
+        depth="0.30"
+        position="0.1475 0.20 0"
+        src="#madera">
+    </a-box>
+
+    <!-- Pared posterior -->
+    <a-box
+        id="paredPosterior"
+        width="0.290"
+        height="0.390"
+        depth="0.005"
+        position="0 0.20 -0.1475"
+        src="#madera">
+    </a-box>
+    <!-- Techo -->
+    <a-box
+        id="techo"
+        width="0.30"
+        height="0.005"
+        depth="0.30"
+        position="0 0.3975 0"
+        src="#madera">
+    </a-box>
+    <!-- BISAGRA FIJA SUPERIOR -->
+<a-entity position="-0.15 0.32 0.1525">
+
+    <a-box
+        width="0.003"
+        height="0.04"
+        depth="0.025"
+        position="-0.0015 0 -0.015"
+        color="silver">
+    </a-box>
+
+    <a-cylinder
+        radius="0.003"
+        height="0.045"
+        color="silver">
+    </a-cylinder>
+
+</a-entity>
+
+<!-- BISAGRA FIJA INFERIOR -->
+<a-entity position="-0.15 0.08 0.1525">
+
+    <a-box
+        width="0.003"
+        height="0.04"
+        depth="0.025"
+        position="-0.0015 0 -0.015"
+        color="silver">
+    </a-box>
+
+    <a-cylinder
+        radius="0.003"
+        height="0.045"
+        color="silver">
+    </a-cylinder>
+
+</a-entity>
+    <!-- Ubicación de la puerta -->
+    <a-entity
+        id="acceso"
+        position="-0.15 0.20 0.1525">
+    </a-entity>
+
+</a-entity>
